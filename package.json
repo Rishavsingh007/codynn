@@ -1,0 +1,25 @@
+{
+  "name": "powered-by-section",
+  "version": "1.0.0",
+  "description": "Powered by section component with SVG logo",
+  "main": "PoweredBySection.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  },
+  "keywords": ["react", "component", "svg", "logo", "powered-by"],
+  "author": "",
+  "license": "MIT"
+}
